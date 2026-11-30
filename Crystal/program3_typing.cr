@@ -4,7 +4,7 @@
 # odd inputs. In Crystal most bad inputs are rejected by the COMPILER, so
 # they are demonstrated in compile_errors/ instead of here.
 # Run:    crystal run program3_typing.cr
-# Tested: Crystal 1.11.2
+# Tested: Crystal 1.22.3
 # =====================================================================
 
 # 'abstract class' + 'abstract def' declare a contract. Unlike Smalltalk's

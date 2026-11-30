@@ -3,7 +3,7 @@
  Problem: inspect the class of many kinds of values, extend a built-in
  class with new methods, and show that control flow is message passing.
  Run:     gst program1_object_model.st
- Tested:  GNU Smalltalk 3.2.92
+ Tested:  GNU Smalltalk 3.2.5
 ====================================================================="
 
 "--- Helper: print a number with 2 decimals WITHOUT Float>>printString -----

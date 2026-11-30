@@ -3,7 +3,7 @@
  Problem: compute areas of different shapes polymorphically, then feed the
  program bad input and see WHEN and HOW each failure appears.
  Run:     gst program3_typing.st
- Tested:  GNU Smalltalk 3.2.92
+ Tested:  GNU Smalltalk 3.2.5
 ====================================================================="
 
 "--- Helper: print a number with 2 decimals WITHOUT Float>>printString -----

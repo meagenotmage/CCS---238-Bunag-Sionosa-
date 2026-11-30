@@ -4,7 +4,7 @@
 # private state, (3) return early from inside a block, (4) write a custom
 # control structure.
 # Run:    crystal run program2_blocks.cr
-# Tested: Crystal 1.11.2
+# Tested: Crystal 1.22.3
 # =====================================================================
 
 # --- Part 1: our own iteration methods ------------------------------------
